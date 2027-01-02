@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # =============================================================================
-# AngelaMos | 2026
+# AngelaMos | 2027
 # install.sh
 # =============================================================================
 # Symlink the `template` command onto PATH so you can scaffold from anywhere.
